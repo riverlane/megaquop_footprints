@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying paper."
+title: "megaquop_footprints"
+abstract: "Stim circuits and Python analysis tools for evaluating surface code memory footprints under a range of circuit-level noise models."
+authors:
+  - name: "Riverlane"
+repository-code: "https://github.com/riverlane/megaquop_footprints"
+type: software
+preferred-citation:
+  type: article
+  title: "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application"
+  year: 2026
+  journal: "arXiv"
+  doi: "10.48550/arXiv.2611.41716"
+  url: "https://arxiv.org/abs/2611.41716"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.41716"
+  authors:
+    - family-names: "Erickson"
+      given-names: "Christopher"
+    - family-names: "Ray"
+      given-names: "Annie"
+    - family-names: "Ivanov"
+      given-names: "Aleksei V."
+    - family-names: "Kunjummen"
+      given-names: "Jonathan"
+    - family-names: "Bay-Smidt"
+      given-names: "Andreas Juul"
+    - family-names: "Majaniemi"
+      given-names: "Joonas"
+    - family-names: "Bothe"
+      given-names: "Marius"
+    - family-names: "Sünderhauf"
+      given-names: "Christoph"
+    - family-names: "Radaelli"
+      given-names: "Marco"
+    - family-names: "Orozco-Ruiz"
+      given-names: "Modesto"
+    - family-names: "Izsák"
+      given-names: "Róbert"
+    - family-names: "van Loon"
+      given-names: "Erik G. C. P."
+    - family-names: "Crawford"
+      given-names: "Ophelia"
+    - family-names: "Campbell"
+      given-names: "Earl T."
+    - family-names: "Blunt"
+      given-names: "Nick S."

@@ -1,0 +1,16 @@
+# IDE specific things
+.vscode/
+
+# cache
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# environments
+.venv/
+
+# artefacts
+*.coverage
+
+# linters
+.ruff_cache/

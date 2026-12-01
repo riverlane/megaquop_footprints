@@ -1,0 +1,33 @@
+=== Optimistic ===
+
+Decoding with mwpm
+
+Fit to combined X & Z (any logical failure):
+p_0=0.0802+-0.0219, Lambda=15.89+-1.04
+Per-basis fits (for reference only, not used for QuOps):
+X-memory: p_0=0.0411+-0.0112, Lambda=15.96+-1.04
+Z-memory: p_0=0.0391+-0.0107, Lambda=15.82+-1.03
+-- Target: 1 MegaQuOp (1e+06 QuOps) --
+Distance to reach target 1e+06 QuOps: 8.70
+Quops at d=9: 1.405e+06 = 1.40 x 1e+06 QuOps
+Qubit count at d=9: 161
+-- Target: 10 MegaQuOps (1e+07 QuOps) --
+Distance to reach target 1e+07 QuOps: 10.50
+Quops at d=11: 1.827e+07 = 1.83 x 1e+07 QuOps
+Qubit count at d=11: 241
+
+Decoding with mwpm_corr
+
+Fit to combined X & Z (any logical failure):
+p_0=0.2861+-0.1004, Lambda=28.94+-2.55
+Per-basis fits (for reference only, not used for QuOps):
+X-memory: p_0=0.1493+-0.0521, Lambda=28.98+-2.53
+Z-memory: p_0=0.1369+-0.0484, Lambda=28.91+-2.57
+-- Target: 1 MegaQuOp (1e+06 QuOps) --
+Distance to reach target 1e+06 QuOps: 7.70
+Quops at d=9: 7.886e+06 = 7.89 x 1e+06 QuOps
+Qubit count at d=9: 161
+-- Target: 10 MegaQuOps (1e+07 QuOps) --
+Distance to reach target 1e+07 QuOps: 9.20
+Quops at d=11: 1.867e+08 = 18.67 x 1e+07 QuOps
+Qubit count at d=11: 241

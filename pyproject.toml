@@ -1,0 +1,20 @@
+[project]
+name = "megaquop-footprints"
+version = "0.1.0"
+description = "Circuits and analysis tools for surface code footprints."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Riverlane", email = "team@riverlane.com" },
+]
+license = { file = "LICENSE.rst" }
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "pymatching>=2.4.0",
+    "sinter>=1.16.0",
+    "stim>=1.16.0",
+]
+
+[project.urls]
+Repository = "https://github.com/riverlane/megaquop_footprints"
